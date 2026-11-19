@@ -1,3 +1,4 @@
+
 <!-- Hero Banner -->
 <p align="center">
   <img
@@ -11,7 +12,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;SQL+%7C+Power+BI+%7C+Excel+%7C+Python;Turning+raw+data+into+clear+business+stories"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst+%26+BI+Analyst;SQL+%7C+Power+BI+%7C+Excel+%7C+Python;Turning+raw+data+into+business+insights;Building+data-driven+solutions"
     alt="Typing introduction"
   />
 </p>
@@ -29,16 +30,20 @@
 
 ## ✨ A Little About Me
 
-🎓 Computer Science graduate from **Ramanujan College, University of Delhi**
+🎓 **B.Sc. (Hons.) Computer Science** graduate from **Ramanujan College, University of Delhi**
 
-I’m an aspiring Data Analyst who enjoys making messy data useful—through thoughtful dashboards, practical reports, and insights that help people make better decisions.
+I'm an aspiring **Data Analyst / Business Intelligence Analyst** passionate about transforming complex datasets into actionable business insights through SQL, Python, Excel, and Power BI.
 
-- 📊 Building projects with SQL, Excel, Power BI, and Python  
-- 🔎 Interested in data cleaning, EDA, KPI reporting, and dashboard design  
-- 🧩 Comfortable with joins, CTEs, subqueries, window functions, and aggregations  
-- 📈 Exploring sales, retail, customer, and business-performance analytics  
-- ☁️ Currently learning cloud and machine-learning fundamentals  
-- 🐱 Powered by curiosity, clean datasets, and probably a cat nearby  
+I enjoy exploring real-world business problems, identifying patterns in data, and developing analytical solutions that support better decision-making.
+
+- 📊 Building end-to-end analytics projects using **SQL, Python, Excel, and Power BI**
+- 🔎 Experienced in **Data Cleaning, EDA, KPI Reporting, and Data Visualization**
+- 🧩 Working with **PostgreSQL, CTEs, Window Functions, Subqueries, and Data Modeling**
+- 🏦 Exploring **Financial Fraud Analytics, Retail Intelligence, and Business Performance**
+- 📈 Developing interactive dashboards and automated reporting solutions
+- ☁️ Learning **AWS, Google Cloud, and Machine Learning fundamentals**
+- 🎯 Seeking **Entry-Level Data Analyst, BI Analyst, and Reporting Analyst opportunities**
+- 🐱 Powered by curiosity, clean datasets, and probably a cat nearby
 
 ---
 
@@ -62,19 +67,60 @@ I’m an aspiring Data Analyst who enjoys making messy data useful—through tho
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 </p>
 
-<p align="center">
-  <b>Analytics:</b> SQL · Excel · Power BI · Python · Pandas · NumPy · EDA · KPI Reporting · DAX<br/>
-  <b>Databases:</b> PostgreSQL · MySQL<br/>
-  <b>Tools:</b> Jupyter Notebook · Git · GitHub · VS Code
-</p>
+### Technical Skills
+
+| Category | Technologies & Skills |
+|----------|----------------------|
+| **Programming** | Python, SQL |
+| **Databases** | PostgreSQL, MySQL |
+| **Business Intelligence** | Power BI, DAX Fundamentals, KPI Dashboards |
+| **Excel** | Power Query, PivotTables, XLOOKUP, Slicers |
+| **Python Libraries** | Pandas, NumPy, Matplotlib, Scikit-learn |
+| **Analytics** | Data Cleaning, EDA, KPI Reporting, ETL, Data Modeling |
+| **Cloud** | AWS (S3, IAM Fundamentals), Google BigQuery Fundamentals |
+| **Development Tools** | Git, GitHub, Jupyter Notebook, VS Code |
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🏦 IEEE-CIS Fraud Detection & Analytics — Python | Power BI
+
+**Financial Transaction Fraud Analysis | BFSI Analytics**
+
+An end-to-end financial fraud analytics project examining **590,540 transactions** from the IEEE-CIS dataset to uncover fraud patterns, transaction risks, and actionable business insights.
+
+**Key Highlights:**
+- Analyzed **590K+ transactions** using Python, Pandas, and NumPy.
+- Identified **20,663 fraudulent transactions**, representing a **3.50% fraud rate**.
+- Examined approximately **$79.74M in transaction value**, including **$3.08M associated with fraud**.
+- Explored fraud distribution across transaction amounts, product categories, card networks, and devices.
+- Engineered time-based features to investigate hourly and daily fraud patterns.
+- Developed exploratory visualizations and worked on interactive Power BI reporting.
+
+**Tech Stack:** Python · Pandas · NumPy · Matplotlib · Power BI · EDA
+
+<p>
+  <a href="https://github.com/Mayank230604/IEEE-CIS-Fraud-Analytics">
+    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Fraud Analytics project" />
+  </a>
+</p>
+
+---
+
 ### 📈 Northwind Traders Analytics — Power BI
 
-An interactive dashboard exploring orders, customers, products, and employee performance. Built to turn operational data into clear, decision-ready insights.
+**Sales Intelligence | Business Performance Analytics**
+
+An interactive Power BI analytics project designed to transform operational business data into meaningful insights across sales, customers, products, and employee performance.
+
+**Key Highlights:**
+- Analyzed sales and order trends to support business performance reporting.
+- Explored customer purchasing behavior and product-level performance.
+- Built interactive dashboards for exploring operational KPIs.
+- Presented analytical findings through intuitive business visualizations.
+
+**Tech Stack:** Power BI · Data Modeling · DAX · Business Intelligence
 
 <p>
   <a href="https://github.com/Mayank230604/NorthWind_Traders_Analytics">
@@ -82,9 +128,22 @@ An interactive dashboard exploring orders, customers, products, and employee per
   </a>
 </p>
 
+---
+
 ### 🗃️ RetailMart Enterprise Analytics — PostgreSQL
 
-A SQL analytics project using views, materialized views, JSON export functions, and reporting across sales, customers, products, stores, and marketing.
+**Enterprise SQL Analytics | Reporting Automation**
+
+A PostgreSQL-based enterprise analytics solution designed to support scalable reporting and business intelligence across multiple operational domains.
+
+**Key Highlights:**
+- Developed **25+ analytical views** for business reporting.
+- Implemented **10 materialized views** to support reusable analytical reporting.
+- Created **32 JSON export functions** for structured data extraction.
+- Organized reporting across executive, sales, customers, products, stores, operations, and marketing.
+- Implemented scheduled materialized-view refresh workflows.
+
+**Tech Stack:** PostgreSQL 16 · SQL · CTEs · Window Functions · Materialized Views · JSON
 
 <p>
   <a href="https://github.com/Mayank230604/Retailmart_Enterprise_Analytics">
@@ -92,9 +151,22 @@ A SQL analytics project using views, materialized views, JSON export functions, 
   </a>
 </p>
 
+---
+
 ### 📊 Dynamic Retail Performance Dashboard — Excel
 
-An interactive Excel dashboard built with PivotTables, Power Query, slicers, formulas, and KPI tracking to reveal retail performance at a glance.
+**Retail Sales Analytics | Interactive Excel Reporting**
+
+An interactive Excel dashboard designed to analyze retail performance through dynamic KPIs, visualizations, and business-focused reporting.
+
+**Key Highlights:**
+- Developed an interactive dashboard using PivotTables, Power Query, and slicers.
+- Analyzed sales and profitability across categories, segments, and countries.
+- Identified top- and bottom-performing product subcategories.
+- Visualized yearly trends and key business performance indicators.
+- Designed intuitive reporting layouts for business decision-making.
+
+**Tech Stack:** Microsoft Excel · Power Query · PivotTables · XLOOKUP · Data Visualization
 
 <p>
   <a href="https://github.com/Mayank230604/Dynamic_Retail_Dashboard">
@@ -104,6 +176,26 @@ An interactive Excel dashboard built with PivotTables, Power Query, slicers, for
 
 ---
 
+## 🎯 Currently Focused On
+
+- Strengthening advanced SQL and PostgreSQL problem-solving skills
+- Building interactive Power BI dashboards and analytical reports
+- Exploring fraud detection and financial transaction analytics
+- Improving data modeling, reporting automation, and business storytelling
+- Preparing for entry-level Data Analyst and Business Intelligence opportunities
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to **Data Analyst, BI Analyst, Business Analyst, and Reporting Analyst opportunities**, along with meaningful collaborations and interesting analytics projects.
+
 <p align="center">
-  <i>Open to entry-level Data Analyst roles, meaningful collaborations, and interesting data problems.</i>
+  <a href="https://www.linkedin.com/in/mayank-adeva-267579335/">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Turning raw data into meaningful insights, one query at a time.</i>
 </p>
