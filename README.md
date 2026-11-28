@@ -51,28 +51,25 @@ I enjoy transforming complex datasets into meaningful business insights using **
 | Category | Technologies & Skills |
 |---|---|
 | **SQL & Databases** | PostgreSQL, MySQL, Joins, Subqueries, CTEs, Window Functions, Views, Materialized Views |
-| **Python** | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook |
+| **Python** | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn |
 | **Power BI** | DAX, Power Query, Data Modeling, Interactive Dashboards |
 | **Excel** | Power Query, PivotTables, XLOOKUP, Conditional Formatting, Slicers |
-| **Analytics** | Data Cleaning, EDA, Statistical Analysis, KPI Reporting, ETL, Business Analysis, Cohort Analysis |
-| **Cloud & Tools** | AWS (S3, IAM Fundamentals), BigQuery Fundamentals, Git, GitHub, VS Code |
+| **Analytics** | Data Cleaning, EDA, Statistical Analysis, ETL, KPI Reporting, Cohort Analysis |
+| **Cloud & Tools** | AWS (S3, IAM Fundamentals), BigQuery Fundamentals, Git, GitHub, Jupyter, VS Code |
 
 ---
 
 ## 🚀 Featured Analytics Projects
 
-### 🏦 IEEE-CIS Fraud Analytics | Python & Power BI
+### 🏦 Payment Fraud & Risk Analytics | Python & Power BI
 
-**Financial Fraud Detection · BFSI Analytics**
+**Financial Risk · Fraud Analytics**
 
-Analyzed **590,540 transactions** from the IEEE-CIS Fraud Detection dataset and identified **20,663 transactions labeled as fraud**, representing a **3.50% fraud rate**.
+Analyzed **590,540 transactions** from the IEEE-CIS Fraud Detection dataset to identify high-risk transaction segments and fraud exposure.
 
-- Built a reproducible Python analysis workflow
-- Developed an interactive Power BI fraud analytics report with dynamic DAX measures
-- Examined fraud patterns across card networks, products, devices, and transaction values
-- Identified **3.87% of total transaction value** as associated with fraud
-- Identified Product C as a high-risk segment with an **11.69% fraud rate**, rising to **13.14% on mobile**
-- Proposed targeted step-up verification for high-risk mobile transactions
+- Identified **20,663 transactions labeled as fraud**, representing a **3.50% fraud rate**.
+- Built a reproducible Python workflow and interactive Power BI report with dynamic DAX metrics.
+- Identified a **13.14% fraud rate for mobile Product C transactions**, proposing targeted step-up verification.
 
 [![Fraud Analytics Dashboard](https://raw.githubusercontent.com/Mayank230604/IEEE-CIS-Fraud-Analytics/main/dashboard-preview.png)](https://github.com/Mayank230604/IEEE-CIS-Fraud-Analytics)
 
@@ -82,24 +79,19 @@ Analyzed **590,540 transactions** from the IEEE-CIS Fraud Detection dataset and 
 
 ---
 
-### 📱 Telecom Churn & Retention Analytics | SQL & Power BI
+### 📱 Telecom Churn & Retention | SQL & Power BI
 
-**Customer Analytics · Churn Analysis · Retention Strategy**
+**Customer Analytics · Retention Strategy**
 
-Analyzed **7,043 telecom customer records** from Maven Analytics using PostgreSQL and Power BI to identify high-churn segments and develop actionable customer retention recommendations.
+Analyzed **7,043 telecom customers** from Maven Analytics to identify high-churn segments and develop data-driven retention recommendations.
 
-- Built PostgreSQL analytical views using CTEs, window functions, and conditional aggregation
-- Developed an interactive two-page Power BI report with dynamic DAX measures
-- Identified an overall existing-customer churn rate of **28.4%**
-- Discovered **68.0% existing-customer churn** among first-year customers on month-to-month contracts
-- Identified better competitor offers and devices as the leading reported churn reasons within the target cohort
-- Proposed a **90-day retention pilot** targeting **889 active customers** associated with **$41,473.30 in monthly charges**
+- Built PostgreSQL analytical views and interactive Power BI dashboards.
+- Identified **68.0% existing-customer churn** among first-year month-to-month customers.
+- Proposed a 90-day retention pilot targeting **889 active customers** with **$41.47K in monthly charges**.
 
-[![Telecom Churn Overview](https://raw.githubusercontent.com/Mayank230604/Telecom-Churn-Retention-Analytics/main/docs/images/churn-overview.png)](https://github.com/Mayank230604/Telecom-Churn-Retention-Analytics)
+[![Telecom Churn Dashboard](https://raw.githubusercontent.com/Mayank230604/Telecom-Churn-Retention-Analytics/main/docs/images/churn-overview.png)](https://github.com/Mayank230604/Telecom-Churn-Retention-Analytics)
 
-[![Telecom Retention Priorities](https://raw.githubusercontent.com/Mayank230604/Telecom-Churn-Retention-Analytics/main/docs/images/retention-priorities.png)](https://github.com/Mayank230604/Telecom-Churn-Retention-Analytics)
-
-**Tech:** PostgreSQL · SQL · Power BI · Power Query · DAX · Cohort Analysis
+**Tech:** PostgreSQL · Power BI · Power Query · DAX · Cohort Analysis
 
 [**View Project →**](https://github.com/Mayank230604/Telecom-Churn-Retention-Analytics)
 
@@ -107,16 +99,13 @@ Analyzed **7,043 telecom customer records** from Maven Analytics using PostgreSQ
 
 ### 🗃️ RetailMart Enterprise Analytics | PostgreSQL
 
-**Enterprise SQL · Business Intelligence Automation**
+**Analytics Engineering · Reporting Automation**
 
-Developed a PostgreSQL analytics platform with reusable reporting components, automated data exports, and a multi-page business dashboard.
+Developed an end-to-end PostgreSQL analytics platform with automated reporting pipelines and reusable analytical components.
 
-- **25+ analytical views**
-- **10 materialized views**
-- **32 JSON export functions**
-- **7-tab dashboard** covering major retail business functions
-- RFM segmentation, customer lifetime value, cohort retention, and ABC analysis
-- **6 rule-based business alerts** supporting customer retention, inventory replenishment, and operational monitoring
+- Engineered **25+ views, 10 materialized views, and 32 JSON export functions**.
+- Built a **7-tab dashboard** covering key retail business functions.
+- Integrated RFM segmentation, customer lifetime value, ABC analysis, and six rule-based business alerts.
 
 [![RetailMart Dashboard](https://raw.githubusercontent.com/Mayank230604/Retailmart_Enterprise_Analytics/main/06_dashboard/src/executive_dashboard.png)](https://github.com/Mayank230604/Retailmart_Enterprise_Analytics)
 
@@ -128,16 +117,13 @@ Developed a PostgreSQL analytics platform with reusable reporting components, au
 
 ### 📊 Dynamic Retail Dashboard | Microsoft Excel
 
-**Retail Sales · Profitability Analysis**
+**Retail Analytics · Profitability Analysis**
 
-Built an interactive Excel dashboard to analyze retail sales, profitability, categories, customer segments, and product performance.
+Developed an interactive Excel dashboard to monitor sales, profitability, customer segments, and regional performance.
 
-- Interactive PivotTables and slicers
-- Power Query data transformation
-- KPI reporting and dynamic visualizations
-- Top/bottom subcategory and yearly trend analysis
-- Identified the Corporate segment as contributing **over 50% of total profit**
-- Identified Technology and Office Supplies as the leading profit-generating categories
+- Automated data transformation and reporting using Power Query, PivotTables, and formulas.
+- Identified the Corporate segment as contributing **over 50% of total profit**.
+- Identified Technology and Office Supplies as the leading profit-generating categories.
 
 [![Excel Dashboard](https://raw.githubusercontent.com/Mayank230604/Dynamic_Retail_Dashboard/main/assets/dashboard_overview.png)](https://github.com/Mayank230604/Dynamic_Retail_Dashboard)
 
@@ -147,18 +133,15 @@ Built an interactive Excel dashboard to analyze retail sales, profitability, cat
 
 ---
 
-### 📈 Northwind Traders Analytics | Power BI
+### 📈 NorthWind Traders Analytics | Power BI
 
-**Sales Intelligence · Business Performance**
+**Sales Intelligence · Operational Analytics**
 
-Analyzed approximately **$1.27M in sales** using the Northwind sample database, exploring customer behavior, product performance, employees, and shipping efficiency.
+Analyzed **$1.27M in sales** using the Northwind sample database to evaluate customer, product, and operational performance.
 
-- SQL extraction and Excel exploratory analysis
-- Interactive Power BI dashboards and DAX measures
-- Star-schema data modeling and KPI reporting
-- Customer, product, and operational performance reporting
-- Identified Beverages as the leading revenue category at **$268K**
-- Benchmarked **830 shipped orders** with a **95.54% on-time delivery rate**
+- Developed a star-schema data model and interactive Power BI dashboards.
+- Identified Beverages as the leading revenue category at **$268K**.
+- Benchmarked 830 shipped orders with a **95.54% on-time delivery rate**.
 
 [![Northwind Dashboard](https://raw.githubusercontent.com/Mayank230604/NorthWind_Traders_Analytics/main/Images/01_introduction.png)](https://github.com/Mayank230604/NorthWind_Traders_Analytics)
 
