@@ -143,7 +143,7 @@ Analyzed **$1.27M in sales** using the Northwind sample database to evaluate cus
 - Identified Beverages as the leading revenue category at **$268K**.
 - Benchmarked 830 shipped orders with a **95.54% on-time delivery rate**.
 
-[![Northwind Dashboard](https://raw.githubusercontent.com/Mayank230604/NorthWind_Traders_Analytics/main/Images/01_introduction.png)](https://github.com/Mayank230604/NorthWind_Traders_Analytics)
+[![Northwind Dashboard](https://raw.githubusercontent.com/Mayank230604/NorthWind_Traders_Analytics/main/Images/02_northwind.png)](https://github.com/Mayank230604/NorthWind_Traders_Analytics)
 
 **Tech:** PostgreSQL · Excel · Power BI · DAX
 
