@@ -1,6 +1,6 @@
 <!-- Hero Banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mayank230604/Mayank230604/main/Cat.jpg" alt="Mayank Adeva profile banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/mayankadeva/mayankadeva/main/Cat.jpg" alt="Mayank Adeva profile banner" width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm Mayank Adeva 👋</h1>
@@ -13,8 +13,8 @@
   <a href="https://www.linkedin.com/in/mayank-adeva-267579335/">
     <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/Mayank230604">
-    <img src="https://img.shields.io/badge/GitHub-Mayank230604-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/mayankadeva">
+    <img src="https://img.shields.io/badge/GitHub-mayankadeva-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -71,11 +71,11 @@ Analyzed **590,540 transactions** from the IEEE-CIS Fraud Detection dataset to i
 - Built a reproducible Python workflow and interactive Power BI report with dynamic DAX metrics.
 - Identified a **13.14% fraud rate for mobile Product C transactions**, proposing targeted step-up verification.
 
-[![Fraud Analytics Dashboard](https://raw.githubusercontent.com/Mayank230604/IEEE-CIS-Fraud-Analytics/main/dashboard-preview.png)](https://github.com/Mayank230604/IEEE-CIS-Fraud-Analytics)
+[![Fraud Analytics Dashboard](https://raw.githubusercontent.com/mayankadeva/IEEE-CIS-Fraud-Analytics/main/dashboard-preview.png)](https://github.com/mayankadeva/IEEE-CIS-Fraud-Analytics)
 
 **Tech:** Python · Pandas · Power BI · DAX · EDA
 
-[**View Project →**](https://github.com/Mayank230604/IEEE-CIS-Fraud-Analytics)
+[**View Project →**](https://github.com/mayankadeva/IEEE-CIS-Fraud-Analytics)
 
 ---
 
@@ -89,11 +89,11 @@ Analyzed **7,043 telecom customers** from Maven Analytics to identify high-churn
 - Identified **68.0% existing-customer churn** among first-year month-to-month customers.
 - Proposed a 90-day retention pilot targeting **889 active customers** with **$41.47K in monthly charges**.
 
-[![Telecom Churn Dashboard](https://raw.githubusercontent.com/Mayank230604/Telecom-Churn-Retention-Analytics/main/docs/images/churn-overview.png)](https://github.com/Mayank230604/Telecom-Churn-Retention-Analytics)
+[![Telecom Churn Dashboard](https://raw.githubusercontent.com/mayankadeva/Telecom-Churn-Retention-Analytics/main/docs/images/churn-overview.png)](https://github.com/mayankadeva/Telecom-Churn-Retention-Analytics)
 
 **Tech:** PostgreSQL · Power BI · Power Query · DAX · Cohort Analysis
 
-[**View Project →**](https://github.com/Mayank230604/Telecom-Churn-Retention-Analytics)
+[**View Project →**](https://github.com/mayankadeva/Telecom-Churn-Retention-Analytics)
 
 ---
 
@@ -107,11 +107,11 @@ Developed an end-to-end PostgreSQL analytics platform with automated reporting p
 - Built a **7-tab dashboard** covering key retail business functions.
 - Integrated RFM segmentation, customer lifetime value, ABC analysis, and six rule-based business alerts.
 
-[![RetailMart Dashboard](https://raw.githubusercontent.com/Mayank230604/Retailmart_Enterprise_Analytics/main/06_dashboard/src/executive_dashboard.png)](https://github.com/Mayank230604/Retailmart_Enterprise_Analytics)
+[![RetailMart Dashboard](https://raw.githubusercontent.com/mayankadeva/Retailmart_Enterprise_Analytics/main/06_dashboard/src/executive_dashboard.png)](https://github.com/mayankadeva/Retailmart_Enterprise_Analytics)
 
 **Tech:** PostgreSQL 16 · SQL · Materialized Views · JSON · ETL
 
-[**View Project →**](https://github.com/Mayank230604/Retailmart_Enterprise_Analytics)
+[**View Project →**](https://github.com/mayankadeva/Retailmart_Enterprise_Analytics)
 
 ---
 
@@ -125,11 +125,11 @@ Developed an interactive Excel dashboard to monitor sales, profitability, custom
 - Identified the Corporate segment as contributing **over 50% of total profit**.
 - Identified Technology and Office Supplies as the leading profit-generating categories.
 
-[![Excel Dashboard](https://raw.githubusercontent.com/Mayank230604/Dynamic_Retail_Dashboard/main/assets/dashboard_overview.png)](https://github.com/Mayank230604/Dynamic_Retail_Dashboard)
+[![Excel Dashboard](https://raw.githubusercontent.com/mayankadeva/Dynamic_Retail_Dashboard/main/assets/dashboard_overview.png)](https://github.com/mayankadeva/Dynamic_Retail_Dashboard)
 
 **Tech:** Excel · Power Query · PivotTables · Advanced Formulas
 
-[**View Project →**](https://github.com/Mayank230604/Dynamic_Retail_Dashboard)
+[**View Project →**](https://github.com/mayankadeva/Dynamic_Retail_Dashboard)
 
 ---
 
@@ -143,11 +143,11 @@ Analyzed **$1.27M in sales** using the Northwind sample database to evaluate cus
 - Identified Beverages as the leading revenue category at **$268K**.
 - Benchmarked 830 shipped orders with a **95.54% on-time delivery rate**.
 
-[![Northwind Dashboard](https://raw.githubusercontent.com/Mayank230604/NorthWind_Traders_Analytics/main/Images/02_northwind.png)](https://github.com/Mayank230604/NorthWind_Traders_Analytics)
+[![Northwind Dashboard](https://raw.githubusercontent.com/mayankadeva/NorthWind_Traders_Analytics/main/Images/02_northwind.png)](https://github.com/mayankadeva/NorthWind_Traders_Analytics)
 
 **Tech:** PostgreSQL · Excel · Power BI · DAX
 
-[**View Project →**](https://github.com/Mayank230604/NorthWind_Traders_Analytics)
+[**View Project →**](https://github.com/mayankadeva/NorthWind_Traders_Analytics)
 
 ---
 
@@ -174,3 +174,4 @@ I'm open to **Data Analyst, BI Analyst, Business Analyst, and Reporting Analyst 
 <p align="center">
   <i>Turning raw data into meaningful insights, one query at a time.</i>
 </p>
+
