@@ -38,9 +38,10 @@ More work: [NorthWind Traders Analytics](https://github.com/mayankadeva/NorthWin
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 </p>
 
-- **SQL:** PostgreSQL, joins, CTEs, window functions, views and materialized views
+- **SQL & databases:** PostgreSQL, MySQL, joins, CTEs, window functions and views
 - **Python:** pandas, NumPy, Matplotlib, Seaborn, scikit-learn
-- **BI & analytics:** Power BI, DAX, Power Query, Excel, data modelling, EDA, KPI reporting and segmentation
-- **Tools:** Git, GitHub, Jupyter, VS Code · AWS S3, IAM and BigQuery fundamentals
+- **Power BI & Excel:** DAX, Power Query, data modelling, PivotTables and XLOOKUP
+- **Analytics:** EDA, statistics, KPI reporting and customer segmentation
+- **Tools & cloud:** Git, GitHub, Jupyter, VS Code · AWS S3, IAM and BigQuery fundamentals
 
 Explore the [portfolio](https://mayankadeva.github.io/) for dashboard previews and more detail, or get in touch on [LinkedIn](https://www.linkedin.com/in/mayank-adeva-267579335/).
